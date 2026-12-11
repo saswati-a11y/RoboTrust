@@ -1,0 +1,6 @@
+name,battery,temperature,sensor
+Warehouse Bot,90,36.5,Working
+Delivery Bot,25,40.2,Working
+Hospital Bot,75,37.1,Faulty
+Security Bot,15,43.0,Faulty
+Inspection Bot,55,38.2,Working
