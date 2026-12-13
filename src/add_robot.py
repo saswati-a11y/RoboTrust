@@ -64,6 +64,3 @@ def add_robot():
     with open("data/robots.csv", "r", encoding="utf-8") as file:
         print(file.read())
 
-
-# Run the program
-add_robot()
